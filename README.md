@@ -21,9 +21,9 @@
 
 <h3 id="the-short-version">👋 A bit about me</h3>
 
-I'm a 3rd-year CS student who likes knowing what happens on both sides of an HTTP request. I started out with **React & Tailwind** on the frontend, picked up **Java** next (mostly because I was already using it for DSA), and went deeper into **Spring Boot** so I'd actually understand how a server works instead of just hitting some third-party API to test my frontend. Now I build both sides myself.
+3rd-year CS student, still figuring a lot out, but I like understanding both sides of a web request instead of just one. Started with **React & Tailwind**, picked up **Java** for DSA, and eventually moved into **Spring Boot** because I wanted to know how a server actually works instead of relying on someone else's API to test my frontend.
 
-Currently looking for **Java Full-Stack** or **Backend** roles where I can work on real features, debug actual problems, and keep learning on the job.
+Looking for **Java Full-Stack** or **Backend** roles — somewhere I can work on real problems and keep learning.
 
 ---
 
@@ -44,7 +44,7 @@ flowchart LR
 <h3 id="projects">🚀 Projects</h3>
 
 <details open>
-<summary><b>🔐 1. Identity Stack — User Management & Auth API</b> <i>(click to toggle)</i></summary>
+<summary><b>🔐 1. Identity Stack — User Management & Auth API</b></summary>
 
 <br>
 
@@ -57,7 +57,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>✍️ 2. Pennat — Full-Stack Blogging Platform</b> <i>(click to toggle)</i></summary>
+<summary><b>✍️ 2. Pennat — Full-Stack Blogging Platform</b></summary>
 
 <br>
 
@@ -69,7 +69,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>🛒 3. EverCart — E-Commerce Backend</b> <i>(click to toggle)</i></summary>
+<summary><b>🛒 3. EverCart — E-Commerce Backend</b></summary>
 
 <br>
 
@@ -85,11 +85,11 @@ flowchart LR
 <h3 id="tech-stack">🧰 Tech Stack</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,react,tailwind,vite,mysql,mongodb,supabase,docker,git,maven,idea,vscode&perline=7" alt="Tech Stack Icons" />
+  <img width="420" src="https://skillicons.dev/icons?i=java,spring,js,react,tailwind,vite,mysql,mongodb,supabase,docker,git,maven,idea,vscode&perline=7" alt="Tech Stack Icons" />
 </p>
 
 <details>
-<summary><b>🔍 Full list + what I'm learning right now</b></summary>
+<summary><b>🔍 Show full list & what I'm learning now</b></summary>
 
 <br>
 
@@ -110,15 +110,10 @@ flowchart LR
 
 ---
 
-<h3 id="github-activity">📊 GitHub Activity</h3>
+<h3 id="github-activity">📊 Most Used Languages</h3>
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankitkumar910&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitkumar910&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=ankitkumar910&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
