@@ -24,21 +24,7 @@ I'm a CS student interested in understanding how things work on both sides of a 
 
 I started with React and Tailwind, picked up Java for DSA, and eventually moved into Spring Boot because I wanted to understand what happens behind the APIs — how servers handle requests, manage data, and bring applications to life.
 
-Currently exploring Java Full-Stack and Backend opportunities where I can work on real-world problems, build useful things, and grow as an engineer.
-
----
-
-<h3 id="how-i-build">⚙️ How I Build</h3>
-
-Roughly how a request flows through the full-stack apps I build:
-
-```mermaid
-flowchart LR
-    A[React + Tailwind UI] -->|REST, JWT| B[Spring Security]
-    B --> C[Spring Boot API]
-    C -->|JPA, Hibernate| D[(MySQL / MongoDB)]
-    C -.->|Containerized| E[Docker]
-```
+Currently exploring Java Full-Stack and Backend opportunities where I can work on real-world problems, build useful things, and grow as an engineer
 
 ---
 
