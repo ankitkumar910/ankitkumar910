@@ -1,61 +1,135 @@
-<h1>
-  <!-- <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px">   -->
+<div align="center">
 
-  Hi, I'm Ankit
-    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhpaDJidW9kNzI3MWowcGV3d2tsdHNwa3NjcTUyZjRkZHZmZHRpYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/YnCjEocBLWZqx403Sv/giphy.gif" width="35px">  
-</h1>
-Java Backend Developer | B.Tech CSE'28
+  <h1>
+    Hey, I'm Ankit
+    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhpaDJidW9kNzI3MWowcGV3d2tsdHNwa3NjcTUyZjRkZHZmZHRpYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/YnCjEocBLWZqx403Sv/giphy.gif" width="32px" alt="wave" />
+  </h1>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;B.Tech+CSE+%2728;Spring+Boot+%2B+React+%2B+MySQL;Open+to+Backend+%26+Full-Stack+Roles" alt="Typing SVG" />
+
+  <p>
+    <a href="#how-i-build">How I Build</a> •
+    <a href="#interactive-project-explorer">Projects</a> •
+    <a href="#stack-under-the-hood">Tech Stack</a> •
+    <a href="#github-activity">Activity</a> •
+    <a href="#ping-me">Connect</a>
+  </p>
 
 
-## About Me
 
-B.Tech CSE student focused on **Java backend development** and building practical, production-oriented applications.
+</div>
 
-Currently working with **Java, Spring Boot, Spring Security, REST APIs, MySQL, and Docker**, while strengthening my foundations in **Data Structures & Algorithms** and software engineering.
+---
 
-I enjoy building projects, understanding how systems work behind the scenes, and improving them through testing, debugging, and deployment.
+<h3 id="the-short-version">👋 The Short Version</h3>
 
-## Technical Skills
+I'm a 3rd-year CS student who likes knowing what happens on both sides of an HTTP request. I actually started with **React & Tailwind** on the frontend. I picked up **Java** next — mainly because I was already using it for DSA — and went deeper into **Spring Boot** since I wanted to understand how servers actually work instead of relying on a third-party library just to test my frontend. Now I build both sides myself.
+ 
+Right now, I'm looking for **Java Full-Stack** or **Backend** opportunities where I can ship real features, debug messy edge cases, and write code that doesn't fall apart under load.
 
-* **Languages:** Java, JavaScript, SQL, HTML, CSS
-* **Backend:** Spring Boot, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs, JWT
-* **Frontend:** React, Tailwind CSS, Vite
-* **Database:** MySQL, Supabase
-* **Tools:** Git, Maven, Docker, Docker Compose, IntelliJ IDEA, VS Code
-* **Areas of Interest:** Backend Development, Data Structures & Algorithms, Software Engineering
+---
 
-## Featured Projects
+<h3 id="how-i-build">⚙️ How I Build</h3>
 
-* [**<img width="20" height="20" style="border-radius:12px;" alt="identity-stack-logo" src="https://github.com/user-attachments/assets/81a08536-91db-4399-b469-89606dd42a06" /> Identity Stack**](https://github.com/ankitkumar910/identity-stack)
-  User management REST API built with Java + Spring Boot, featuring JWT authentication, RBAC, validation, CRUD, search, pagination, sorting, automated testing, Docker, and deployment.
+Here is how a typical request moves through the full-stack apps I build:
 
-* [**<img width="20" style="border-radius:12px"   alt="Screenshot 2026-05-03 181134" src="https://img.icons8.com/?size=100&id=111456&format=png&color=ffffff" style="border-radius: 10px;" /> Pennat**](https://github.com/ankitkumar910/Pennat) Full-stack blogging platform for creating, reading, saving, and managing posts.
+```mermaid
+flowchart LR
+    A[React + Tailwind UI] -->|REST, JWT| B[Spring Security]
+    B --> C[Spring Boot API]
+    C -->|JPA, Hibernate| D[(MySQL / MongoDB)]
+    C -.->|Containerized| E[Docker]
+```
+ 
 
-* [**🛒 EverCart**](https://github.com/kumarr-ankit/EverCart) 
-  E-commerce backend built with Spring Boot, MongoDB, JWT authentication, role-based access, and Cloudinary integration.
+---
 
-## Currently Learning
+<h3 id="interactive-project-explorer">🚀 Interactive Project Explorer</h3>
 
-* Advanced Spring Boot & Spring Security
-* Testing with JUnit & Mockito
-* Redis and application logging
-* Data Structures & Algorithms
-* System Design & Backend Architecture
+Click on any project below to expand its architecture, stack, and what I actually learned building it.
 
-## Connect With Me
+<details open>
+<summary><b>🔐 1. Identity Stack — Production-Ready Auth & User API</b> <i>(click to toggle)</i></summary>
+
+<br>
+
+- **Repo:** [github.com/ankitkumar910/identity-stack](https://github.com/ankitkumar910/identity-stack)
+- **Stack:** `Java` • `Spring Boot` • `Spring Security` • `JWT` • `MySQL` • `Docker`
+- **What it is:** A standalone user management service built to handle authentication, role-based access control (RBAC), search, pagination, and sorting out of the box.
+- **Why I built it:** Every full-stack app needs auth, and copying security configs between repos gets messy fast.
+- **Highlight:** Wrote automated unit/integration tests and packaged the whole setup with Docker so it spins up with one command.
+
+</details>
+
+<details>
+<summary><b>✍️ 2. Pennat — Full-Stack Blogging Platform</b> <i>(click to toggle)</i></summary>
+
+<br>
+
+- **Repo:** [github.com/ankitkumar910/Pennat](https://github.com/ankitkumar910/Pennat)
+- **Stack:** `React 19` • `Vite` • `Tailwind CSS` • `Supabase` • `Tiptap` • `shadcn/ui` • `Cloudinary` • `PWA`
+- **What it is:** A writing and reading platform where users can draft, publish, bookmark, and follow other writers — with Google OAuth and full-text search.
+- **Why I built it:** Wanted to ship a complete, deployed product end-to-end using a backend-as-a-service instead of hand-rolling every API.
+
+</details>
+
+<details>
+<summary><b>🛒 3. EverCart — E-Commerce Backend Engine</b> <i>(click to toggle)</i></summary>
+
+<br>
+
+- **Repo:** [github.com/kumarr-ankit/EverCart](https://github.com/kumarr-ankit/EverCart)
+- **Stack:** `Spring Boot` • `MongoDB` • `JWT` • `RBAC` • `Cloudinary`
+- **What it is:** Backend architecture for an online store supporting catalog management, customer/admin roles, and cloud media uploads.
+- **Why I built it:** Tested out document modeling in MongoDB alongside third-party media storage pipelines.
+
+</details>
+
+---
+
+<h3 id="stack-under-the-hood">🧰 Stack Under the Hood</h3>
 
 <p align="left">
-  
-  <a href="https://www.linkedin.com/in/kumarankit1218/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
-  </a>
-  
-  <a href="https://leetcode.com/u/ankit-kumarr/">
-    <img src="https://cdn.simpleicons.org/leetcode" width="40" alt="LeetCode" />
-  </a>
-  
-  <a href="https://github.com/ankitkumar910">
-    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" />
-  </a>
-  
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,tailwind,vite,mysql,mongodb,supabase,docker,git,maven,idea,vscode&perline=7" alt="Tech Stack Icons" />
 </p>
+
+<details>
+<summary><b>🔍 Show full skill matrix & what I'm currently learning</b></summary>
+
+<br>
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Core Languages** | Java, JavaScript, SQL, HTML, CSS |
+| **Backend & Security** | Spring Boot, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs, JWT |
+| **Frontend** | React, Tailwind CSS, Vite |
+| **Databases** | MySQL, MongoDB, Supabase |
+| **DevOps & Workflow** | Docker, Docker Compose, Git, Maven, IntelliJ IDEA, VS Code |
+
+**Currently digging into:**
+- Caching strategies with **Redis**
+- Cleaner mocking & test coverage with **JUnit & Mockito**
+- Application logging, basic **System Design**, and daily **DSA** practice
+
+</details>
+
+---
+
+<h3 id="github-activity">📊 GitHub Activity</h3>
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankitkumar910&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitkumar910&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=ankitkumar910&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+<h3 id="ping-me">📬 Ping Me</h3>
+
+If you're hiring for Java Full-Stack or Backend roles—or just want to talk about Spring Boot, system design, or side projects—reach out anytime:
+
+<p align="left"> <a href="https://www.linkedin.com/in/kumarankit1218/"> <img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn" /> </a> &nbsp; <a href="https://leetcode.com/u/ankit-kumarr/"> <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38" alt="LeetCode" /> </a> &nbsp; <a href="https://github.com/ankitkumar910"> <img src="https://skillicons.dev/icons?i=github" width="38" alt="GitHub" /> </a> &nbsp; <a href="mailto:ankitkumar382004@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail" width="38" alt="Email" /> </a> </p>
