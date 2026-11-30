@@ -19,11 +19,12 @@
 
 ---
 
-<h3 id="the-short-version">👋 A bit about me</h3>
+<h3 id="the-short-version">A bit about me</h3>
+I'm a CS student interested in understanding how things work on both sides of a web request, not just what users see on the screen.
 
-3rd-year CS student, still figuring a lot out, but I like understanding both sides of a web request instead of just one. Started with **React & Tailwind**, picked up **Java** for DSA, and eventually moved into **Spring Boot** because I wanted to know how a server actually works instead of relying on someone else's API to test my frontend.
+I started with React and Tailwind, picked up Java for DSA, and eventually moved into Spring Boot because I wanted to understand what happens behind the APIs — how servers handle requests, manage data, and bring applications to life.
 
-Looking for **Java Full-Stack** or **Backend** roles — somewhere I can work on real problems and keep learning.
+Currently exploring Java Full-Stack and Backend opportunities where I can work on real-world problems, build useful things, and grow as an engineer.
 
 ---
 
