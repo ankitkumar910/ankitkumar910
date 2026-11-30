@@ -1,18 +1,20 @@
-<div align="center">
+<div align="left">
 
   <h1>
     Hey, I'm Ankit
     <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhpaDJidW9kNzI3MWowcGV3d2tsdHNwa3NjcTUyZjRkZHZmZHRpYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/YnCjEocBLWZqx403Sv/giphy.gif" width="32px" alt="wave" />
   </h1>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;B.Tech+CSE+%2728;Spring+Boot+%2B+React+%2B+MySQL;Open+to+Backend+%26+Full-Stack+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=false&vCenter=true&lines=Java+Full-Stack+Developer;B.Tech+CSE+%2728;Spring+Boot+%2B+React+%2B+MySQL;Open+to+Backend+%26+Full-Stack+Roles" alt="Typing SVG" />
 
+<!--
   <p>
     <a href="#projects">Projects</a> •
     <a href="#tech-stack">Tech Stack</a> •
-    <a href="#github-activity">Activity</a> •
     <a href="#ping-me">Connect</a>
   </p>
+-->
+  
 
 </div>
 
@@ -75,7 +77,7 @@ Currently exploring Java Full-Stack and Backend opportunities where I can work o
 </p>
 
 <details>
-<summary><b>🔍 Show full list & what I'm learning now</b></summary>
+<summary><b>🔍 Show full list </b></summary>
 
 <br>
 
