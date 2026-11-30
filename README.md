@@ -9,29 +9,27 @@
 
   <p>
     <a href="#how-i-build">How I Build</a> •
-    <a href="#interactive-project-explorer">Projects</a> •
-    <a href="#stack-under-the-hood">Tech Stack</a> •
+    <a href="#projects">Projects</a> •
+    <a href="#tech-stack">Tech Stack</a> •
     <a href="#github-activity">Activity</a> •
     <a href="#ping-me">Connect</a>
   </p>
-
-
 
 </div>
 
 ---
 
-<h3 id="the-short-version">👋 The Short Version</h3>
+<h3 id="the-short-version">👋 A bit about me</h3>
 
-I'm a 3rd-year CS student who likes knowing what happens on both sides of an HTTP request. I actually started with **React & Tailwind** on the frontend. I picked up **Java** next — mainly because I was already using it for DSA — and went deeper into **Spring Boot** since I wanted to understand how servers actually work instead of relying on a third-party library just to test my frontend. Now I build both sides myself.
- 
-Right now, I'm looking for **Java Full-Stack** or **Backend** opportunities where I can ship real features, debug messy edge cases, and write code that doesn't fall apart under load.
+I'm a 3rd-year CS student who likes knowing what happens on both sides of an HTTP request. I started out with **React & Tailwind** on the frontend, picked up **Java** next (mostly because I was already using it for DSA), and went deeper into **Spring Boot** so I'd actually understand how a server works instead of just hitting some third-party API to test my frontend. Now I build both sides myself.
+
+Currently looking for **Java Full-Stack** or **Backend** roles where I can work on real features, debug actual problems, and keep learning on the job.
 
 ---
 
 <h3 id="how-i-build">⚙️ How I Build</h3>
 
-Here is how a typical request moves through the full-stack apps I build:
+Roughly how a request flows through the full-stack apps I build:
 
 ```mermaid
 flowchart LR
@@ -40,24 +38,21 @@ flowchart LR
     C -->|JPA, Hibernate| D[(MySQL / MongoDB)]
     C -.->|Containerized| E[Docker]
 ```
- 
 
 ---
 
-<h3 id="interactive-project-explorer">🚀 Interactive Project Explorer</h3>
-
-Click on any project below to expand its architecture, stack, and what I actually learned building it.
+<h3 id="projects">🚀 Projects</h3>
 
 <details open>
-<summary><b>🔐 1. Identity Stack — Production-Ready Auth & User API</b> <i>(click to toggle)</i></summary>
+<summary><b>🔐 1. Identity Stack — User Management & Auth API</b> <i>(click to toggle)</i></summary>
 
 <br>
 
 - **Repo:** [github.com/ankitkumar910/identity-stack](https://github.com/ankitkumar910/identity-stack)
 - **Stack:** `Java` • `Spring Boot` • `Spring Security` • `JWT` • `MySQL` • `Docker`
-- **What it is:** A standalone user management service built to handle authentication, role-based access control (RBAC), search, pagination, and sorting out of the box.
-- **Why I built it:** Every full-stack app needs auth, and copying security configs between repos gets messy fast.
-- **Highlight:** Wrote automated unit/integration tests and packaged the whole setup with Docker so it spins up with one command.
+- **What it is:** A user management API — auth, role-based access (RBAC), search, pagination, sorting.
+- **Why I built it:** Got tired of copy-pasting security config between repos every time I started a new project, so I built one piece I could reuse.
+- **Notes:** Has unit/integration tests, and it's Dockerized so it runs with one command.
 
 </details>
 
@@ -68,33 +63,33 @@ Click on any project below to expand its architecture, stack, and what I actuall
 
 - **Repo:** [github.com/ankitkumar910/Pennat](https://github.com/ankitkumar910/Pennat)
 - **Stack:** `React 19` • `Vite` • `Tailwind CSS` • `Supabase` • `Tiptap` • `shadcn/ui` • `Cloudinary` • `PWA`
-- **What it is:** A writing and reading platform where users can draft, publish, bookmark, and follow other writers — with Google OAuth and full-text search.
-- **Why I built it:** Wanted to ship a complete, deployed product end-to-end using a backend-as-a-service instead of hand-rolling every API.
+- **What it is:** A write/read platform — draft, publish, bookmark, and follow other writers, with Google OAuth and full-text search.
+- **Why I built it:** Wanted to take something all the way to a deployed, working product without writing every API myself, so I used Supabase as the backend here.
 
 </details>
 
 <details>
-<summary><b>🛒 3. EverCart — E-Commerce Backend Engine</b> <i>(click to toggle)</i></summary>
+<summary><b>🛒 3. EverCart — E-Commerce Backend</b> <i>(click to toggle)</i></summary>
 
 <br>
 
 - **Repo:** [github.com/kumarr-ankit/EverCart](https://github.com/kumarr-ankit/EverCart)
 - **Stack:** `Spring Boot` • `MongoDB` • `JWT` • `RBAC` • `Cloudinary`
-- **What it is:** Backend architecture for an online store supporting catalog management, customer/admin roles, and cloud media uploads.
-- **Why I built it:** Tested out document modeling in MongoDB alongside third-party media storage pipelines.
+- **What it is:** Backend for an online store — catalog, customer/admin roles, image uploads to the cloud.
+- **Why I built it:** Wanted to try MongoDB instead of MySQL for a change, and plug in a cloud storage pipeline for media.
 
 </details>
 
 ---
 
-<h3 id="stack-under-the-hood">🧰 Stack Under the Hood</h3>
+<h3 id="tech-stack">🧰 Tech Stack</h3>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,js,react,tailwind,vite,mysql,mongodb,supabase,docker,git,maven,idea,vscode&perline=7" alt="Tech Stack Icons" />
 </p>
 
 <details>
-<summary><b>🔍 Show full skill matrix & what I'm currently learning</b></summary>
+<summary><b>🔍 Full list + what I'm learning right now</b></summary>
 
 <br>
 
@@ -106,10 +101,10 @@ Click on any project below to expand its architecture, stack, and what I actuall
 | **Databases** | MySQL, MongoDB, Supabase |
 | **DevOps & Workflow** | Docker, Docker Compose, Git, Maven, IntelliJ IDEA, VS Code |
 
-**Currently digging into:**
-- Caching strategies with **Redis**
-- Cleaner mocking & test coverage with **JUnit & Mockito**
-- Application logging, basic **System Design**, and daily **DSA** practice
+**Right now I'm learning:**
+- Caching with **Redis**
+- Writing better tests with **JUnit & Mockito**
+- Logging, basic **System Design**, and daily **DSA** practice
 
 </details>
 
@@ -130,6 +125,6 @@ Click on any project below to expand its architecture, stack, and what I actuall
 
 <h3 id="ping-me">📬 Ping Me</h3>
 
-If you're hiring for Java Full-Stack or Backend roles—or just want to talk about Spring Boot, system design, or side projects—reach out anytime:
+If you're hiring for Java Full-Stack or Backend roles, or just want to talk Spring Boot, system design, or side projects, feel free to reach out:
 
 <p align="left"> <a href="https://www.linkedin.com/in/kumarankit1218/"> <img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn" /> </a> &nbsp; <a href="https://leetcode.com/u/ankit-kumarr/"> <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38" alt="LeetCode" /> </a> &nbsp; <a href="https://github.com/ankitkumar910"> <img src="https://skillicons.dev/icons?i=github" width="38" alt="GitHub" /> </a> &nbsp; <a href="mailto:ankitkumar382004@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail" width="38" alt="Email" /> </a> </p>
