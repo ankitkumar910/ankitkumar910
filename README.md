@@ -19,7 +19,7 @@
 
 ---
 
-<h3 id="the-short-version">A bit about me</h3>
+<h3 id="the-short-version">🙋 A bit about me</h3>
 I'm a CS student interested in understanding how things work on both sides of a web request, not just what users see on the screen.
 
 I started with React and Tailwind, picked up Java for DSA, and eventually moved into Spring Boot because I wanted to understand what happens behind the APIs — how servers handle requests, manage data, and bring applications to life.
