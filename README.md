@@ -8,7 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Full-Stack+Developer;B.Tech+CSE+%2728;Spring+Boot+%2B+React+%2B+MySQL;Open+to+Backend+%26+Full-Stack+Roles" alt="Typing SVG" />
 
   <p>
-    <a href="#how-i-build">How I Build</a> •
     <a href="#projects">Projects</a> •
     <a href="#tech-stack">Tech Stack</a> •
     <a href="#github-activity">Activity</a> •
