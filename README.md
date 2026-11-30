@@ -97,14 +97,6 @@ Currently exploring Java Full-Stack and Backend opportunities where I can work o
 
 ---
 
-<h3 id="github-activity">📊 Most Used Languages</h3>
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitkumar910&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
 <h3 id="ping-me">📬 Ping Me</h3>
 
 If you're hiring for Java Full-Stack or Backend roles, or just want to talk Spring Boot, system design, or side projects, feel free to reach out:
