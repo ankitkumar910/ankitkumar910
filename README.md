@@ -31,7 +31,7 @@ Currently exploring Java Full-Stack and Backend opportunities where I can work o
 <h3 id="projects">🚀 Projects</h3>
 
 <details open>
-<summary><b>🔐 1. Identity Stack — User Management & Auth API</b></summary>
+<summary>🔐 1. Identity Stack — User Management & Auth API</summary>
 
 <br>
 
@@ -44,7 +44,7 @@ Currently exploring Java Full-Stack and Backend opportunities where I can work o
 </details>
 
 <details>
-<summary><b>✍️ 2. Pennat — Full-Stack Blogging Platform</b></summary>
+<summary>✍️ 2. Pennat — Full-Stack Blogging Platform</summary>
 
 <br>
 
@@ -56,7 +56,7 @@ Currently exploring Java Full-Stack and Backend opportunities where I can work o
 </details>
 
 <details>
-<summary><b>🛒 3. EverCart — E-Commerce Backend</b></summary>
+<summary>🛒 3. EverCart — E-Commerce Backend</summary>
 
 <br>
 
