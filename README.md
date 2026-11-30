@@ -1,6 +1,8 @@
 <h1>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px">
+  <!-- <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="35px">   -->
+
   Hi, I'm Ankit
+    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhpaDJidW9kNzI3MWowcGV3d2tsdHNwa3NjcTUyZjRkZHZmZHRpYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/YnCjEocBLWZqx403Sv/giphy.gif" width="35px">  
 </h1>
 Java Backend Developer | B.Tech CSE'28
 
